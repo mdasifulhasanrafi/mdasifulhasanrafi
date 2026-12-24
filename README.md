@@ -8,8 +8,8 @@ I'm a BSc **Information Technology** student at **London South Bank University**
 
 - 📊 Learning data pipelines, analysis and visualisation
 - 💻 Building web apps and PWAs
-- 🎓 Course Representative at LSBU
-- 🌍 English · Bangla · Hindi · Urdu
+- 🎓 Peer Assisted Learner -PAL @ LSBU
+- 🎓 Course Representative @ LSBU
 
 ### 🛠️ Languages & Tools
 
